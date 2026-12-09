@@ -1,0 +1,53 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Secrets and runtime state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+data/
+!src/stride/data/
+!tests/data/
+KILL_SWITCH
+KILL_SWITCH_*
+HALT
+HALT_*
+*.db
+*.db-journal
+*.sqlite
+*.log
+logs/
+
+# Reports output
+reports/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Internal marketing and launch docs
+docs/growth/
